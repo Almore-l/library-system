@@ -1,0 +1,19 @@
+{
+  "books": [
+    {
+      "book_id": 1,
+      "title": "С.Кинг \"Кэрри\"",
+      "author": "С.Кинг",
+      "year": 1974,
+      "isbn": "9785170788170",
+      "is_borrowed": false
+    }
+  ],
+  "readers": [],
+  "borrow_records": [],
+  "next_ids": {
+    "book_id": 2,
+    "reader_id": 1,
+    "record_id": 1
+  }
+}
